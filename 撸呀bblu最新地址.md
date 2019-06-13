@@ -9,11 +9,14 @@
 <li>
 <p>*撸呀bblu最新地址3： <a href="http://4bblu.com" rel="nofollow">www.4bblu.com</a></p>
 </li>
+</ul>
+<p>本站备用域名数字5到12加bblu.com</p>
+<ul>
 <li>
 <p>*网址邮箱：<a href="mailto:luyacom@gmail.com">luyacom@gmail.com</a>【可发送任意内容获得最新访问地址】</p>
 </li>
 <li>
-<p>*猫咪AV发布页2：<a href="http://www.ebay.com/usr/maomiavdy-1" rel="nofollow">猫咪AV发布页（备用）</a></p>
+<p>*撸呀bblu发布页2：<a href="http://www.ebay.com/usr/maomiavdy-1" rel="nofollow">撸呀bblu发布页（备用）</a></p>
 </li>
 </ul>
 <p>如果您记不住本站域名，请收藏本站域名，本站经常会换一次域名，收藏越多越永久能访问本站。至少要收藏5个以上，才是好狼友。</p>
@@ -24,5 +27,3 @@
 <li>*撸呀bblu温馨提示：海外网络永久域名：<a href="http://www.luya1.com" rel="nofollow">www.luya1.com</a>
 </li>
 </ul>
-
-        </div>
