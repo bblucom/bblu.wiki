@@ -15,9 +15,6 @@
 <li>
 <p>*网址邮箱：<a href="mailto:luyacom@gmail.com">luyacom@gmail.com</a>【可发送任意内容获得最新访问地址】</p>
 </li>
-<li>
-<p>*撸呀bblu发布页2：<a href="http://www.ebay.com/usr/maomiavdy-1" rel="nofollow">撸呀bblu发布页（备用）</a></p>
-</li>
 </ul>
 <p>如果您记不住本站域名，请收藏本站域名，本站经常会换一次域名，收藏越多越永久能访问本站。至少要收藏5个以上，才是好狼友。</p>
 <ul>
