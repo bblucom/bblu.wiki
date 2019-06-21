@@ -21,6 +21,6 @@
 <li>*1.使用电脑的用户，请按键盘上的Ctrl+D進行收藏</li>
 <li>*2.苹果手机用户请在浏览器点击添加书签，然后添加到个人收藏或者添加到主屏幕。</li>
 <li>*3.安卓手机用户请点击或者打开设置，然后点击添加到书签或者添加到主屏幕。</li>
-<li>*撸呀bblu温馨提示：海外网络永久域名：<a href="http://www.luya1.com" rel="nofollow">www.luya1.com</a>
+<li>*撸呀bblu温馨提示：海外网络永久域名：<a href="http://www.1bblu.com" rel="nofollow">www.1bblu.com</a>
 </li>
 </ul>
