@@ -2,13 +2,13 @@
 <ul>
 
 <li>
-<p>*撸呀bblu最新地址2： <a href="http://3bblu.com" rel="nofollow">www.3bblu.com</a></p>
+<p>*撸呀bblu最新地址2： <a href="http://10bblu.com" rel="nofollow">www.10bblu.com</a></p>
 </li>
 <li>
-<p>*撸呀bblu最新地址3： <a href="http://4bblu.com" rel="nofollow">www.4bblu.com</a></p>
+<p>*撸呀bblu最新地址3： <a href="http://11bblu.com" rel="nofollow">www.11bblu.com</a></p>
 </li>
 <li>
-<p>*撸呀bblu最新地址1：<a href="http://2bblu.com" rel="nofollow">www.5bblu.com</a></p>
+<p>*撸呀bblu最新地址1：<a href="http://12bblu.com" rel="nofollow">www.12bblu.com</a></p>
 </li>
 </ul>
 <p>本站备用域名数字5到12加bblu.com</p>
